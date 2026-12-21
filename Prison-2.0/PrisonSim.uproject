@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.3",
+	"Category": "",
+	"Description": "PrisonSim - PC prison management simulator (offline, installer-ready)",
+	"Modules": [
+		{
+			"Name": "PrisonSim",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"Core",
+				"AIModule",
+				"NavigationSystem",
+				"UMG",
+				"Slate",
+				"SlateCore"
+			]
+		}
+	]
+}
